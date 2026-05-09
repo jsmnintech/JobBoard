@@ -1,0 +1,10 @@
+{
+  "id": "social-content-downloader",
+  "name": "Social Content Downloader",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Downloads social media content (videos, images, captions) into your vault so it persists even if the creator deletes it.",
+  "author": "jsmnintech",
+  "authorUrl": "https://github.com/jsmnintech",
+  "isDesktopOnly": true
+}
